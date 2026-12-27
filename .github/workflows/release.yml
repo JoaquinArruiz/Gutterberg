@@ -76,7 +76,7 @@ jobs:
 
       # The notices of the Rust crates, the npm packages and pdfium. The file is built into the app (Preferences ›
       # About shows it) and bundled with every installer, so it has to exist before the build.
-      - uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2
+      - uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2
         with:
           tool: cargo-about@0.9.2
       - name: Collect the third-party licenses
@@ -94,7 +94,7 @@ jobs:
           cp "target/${{ matrix.target }}/release/gutterberg-cli$ext" "src-tauri/binaries/gutterberg-cli-${{ matrix.target }}$ext"
           echo "CLI_ASSET=src-tauri/binaries/gutterberg-cli-${{ matrix.target }}$ext" >> "$GITHUB_ENV"
 
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         id: tauri
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
