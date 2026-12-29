@@ -76,7 +76,7 @@ jobs:
 
       # The notices of the Rust crates, the npm packages and pdfium. The file is built into the app (Preferences ›
       # About shows it) and bundled with every installer, so it has to exist before the build.
-      - uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2
+      - uses: taiki-e/install-action@22bcfa50df7492e061fabef284e558f934ac863e # v2
         with:
           tool: cargo-about@0.9.2
       - name: Collect the third-party licenses
